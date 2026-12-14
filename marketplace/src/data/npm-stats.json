@@ -1,442 +1,478 @@
 {
-  "generatedAt": "2026-12-13T13:43:33.828Z",
-  "publishedCount": 313,
+  "generatedAt": "2026-12-14T14:22:18.962Z",
+  "publishedCount": 333,
   "candidateCount": 433,
-  "totalDay": 2557,
-  "totalWeek": 11973,
-  "totalMonth": 36848,
+  "totalDay": 3203,
+  "totalWeek": 14612,
+  "totalMonth": 39107,
   "top": [
     {
       "name": "@intentsolutionsio/mempool-analyzer",
-      "lastDay": 318,
-      "lastWeek": 2219,
-      "lastMonth": 4613
-    },
-    {
-      "name": "@intentsolutionsio/claude-pack",
-      "lastDay": 44,
-      "lastWeek": 620,
-      "lastMonth": 1660
+      "lastDay": 258,
+      "lastWeek": 2282,
+      "lastMonth": 4855
     },
     {
       "name": "@intentsolutionsio/jeremy-vertex-ai",
-      "lastDay": 55,
-      "lastWeek": 340,
-      "lastMonth": 1385
+      "lastDay": 45,
+      "lastWeek": 347,
+      "lastMonth": 1368
     },
     {
       "name": "@intentsolutionsio/arbitrage-opportunity-finder",
-      "lastDay": 12,
-      "lastWeek": 468,
-      "lastMonth": 1370
+      "lastDay": 7,
+      "lastWeek": 395,
+      "lastMonth": 1367
     },
     {
       "name": "@intentsolutionsio/flash-loan-simulator",
-      "lastDay": 7,
-      "lastWeek": 451,
-      "lastMonth": 1202
+      "lastDay": 8,
+      "lastWeek": 384,
+      "lastMonth": 1206
+    },
+    {
+      "name": "@intentsolutionsio/elevenlabs-pack",
+      "lastDay": 144,
+      "lastWeek": 641,
+      "lastMonth": 842
+    },
+    {
+      "name": "@intentsolutionsio/langchain-py-pack",
+      "lastDay": 44,
+      "lastWeek": 195,
+      "lastMonth": 640
     },
     {
       "name": "@intentsolutionsio/databricks-pack",
-      "lastDay": 53,
-      "lastWeek": 166,
-      "lastMonth": 578
-    },
-    {
-      "name": "@intentsolutionsio/groq-pack",
-      "lastDay": 19,
-      "lastWeek": 104,
-      "lastMonth": 452
+      "lastDay": 20,
+      "lastWeek": 175,
+      "lastMonth": 566
     },
     {
       "name": "@intentsolutionsio/jeremy-vertex-engine",
-      "lastDay": 27,
-      "lastWeek": 154,
-      "lastMonth": 439
+      "lastDay": 24,
+      "lastWeek": 162,
+      "lastMonth": 428
     },
     {
       "name": "@intentsolutionsio/jeremy-vertex-validator",
-      "lastDay": 25,
-      "lastWeek": 136,
-      "lastMonth": 404
+      "lastDay": 19,
+      "lastWeek": 141,
+      "lastMonth": 389
     },
     {
       "name": "@intentsolutionsio/clickhouse-pack",
-      "lastDay": 15,
-      "lastWeek": 106,
-      "lastMonth": 376
+      "lastDay": 6,
+      "lastWeek": 99,
+      "lastMonth": 366
     },
     {
       "name": "@intentsolutionsio/jeremy-adk-orchestrator",
-      "lastDay": 25,
-      "lastWeek": 125,
-      "lastMonth": 371
+      "lastDay": 31,
+      "lastWeek": 144,
+      "lastMonth": 365
     },
     {
-      "name": "@intentsolutionsio/retellai-pack",
-      "lastDay": 58,
-      "lastWeek": 145,
-      "lastMonth": 342
+      "name": "@intentsolutionsio/jeremy-vertex-terraform",
+      "lastDay": 20,
+      "lastWeek": 139,
+      "lastMonth": 354
     },
     {
       "name": "@intentsolutionsio/cohere-pack",
-      "lastDay": 65,
-      "lastWeek": 139,
-      "lastMonth": 339
+      "lastDay": 4,
+      "lastWeek": 134,
+      "lastMonth": 333
     },
     {
       "name": "@intentsolutionsio/shopify-pack",
-      "lastDay": 11,
-      "lastWeek": 87,
-      "lastMonth": 339
+      "lastDay": 14,
+      "lastWeek": 92,
+      "lastMonth": 331
     },
     {
       "name": "@intentsolutionsio/together-pack",
-      "lastDay": 11,
-      "lastWeek": 54,
+      "lastDay": 9,
+      "lastWeek": 56,
       "lastMonth": 329
     },
     {
-      "name": "@intentsolutionsio/mistral-pack",
-      "lastDay": 23,
-      "lastWeek": 95,
-      "lastMonth": 321
-    },
-    {
       "name": "@intentsolutionsio/003-jeremy-vertex-ai-media-master",
-      "lastDay": 44,
-      "lastWeek": 151,
-      "lastMonth": 307
+      "lastDay": 30,
+      "lastWeek": 170,
+      "lastMonth": 327
     },
     {
-      "name": "@intentsolutionsio/jeremy-github-actions-gcp",
-      "lastDay": 16,
-      "lastWeek": 119,
-      "lastMonth": 288
+      "name": "@intentsolutionsio/mistral-pack",
+      "lastDay": 8,
+      "lastWeek": 93,
+      "lastMonth": 322
     },
     {
-      "name": "@intentsolutionsio/vastai-pack",
-      "lastDay": 10,
-      "lastWeek": 52,
-      "lastMonth": 230
+      "name": "@intentsolutionsio/jeremy-adk-terraform",
+      "lastDay": 19,
+      "lastWeek": 128,
+      "lastMonth": 312
     },
     {
-      "name": "@intentsolutionsio/openevidence-pack",
-      "lastDay": 11,
-      "lastWeek": 42,
-      "lastMonth": 223
+      "name": "@intentsolutionsio/jeremy-firebase",
+      "lastDay": 26,
+      "lastWeek": 129,
+      "lastMonth": 300
     },
     {
       "name": "@intentsolutionsio/langchain-pack",
-      "lastDay": 8,
-      "lastWeek": 61,
-      "lastMonth": 222
+      "lastDay": 9,
+      "lastWeek": 63,
+      "lastMonth": 219
     },
     {
-      "name": "@intentsolutionsio/coreweave-pack",
+      "name": "@intentsolutionsio/openevidence-pack",
       "lastDay": 12,
-      "lastWeek": 48,
-      "lastMonth": 210
+      "lastWeek": 50,
+      "lastMonth": 219
     },
     {
-      "name": "@intentsolutionsio/intercom-pack",
-      "lastDay": 11,
+      "name": "@intentsolutionsio/notion-pack",
+      "lastDay": 3,
       "lastWeek": 46,
       "lastMonth": 200
     },
     {
-      "name": "@intentsolutionsio/granola-pack",
-      "lastDay": 10,
-      "lastWeek": 44,
-      "lastMonth": 197
+      "name": "@intentsolutionsio/zai-cli",
+      "lastDay": 16,
+      "lastWeek": 61,
+      "lastMonth": 200
     },
     {
-      "name": "@intentsolutionsio/zai-cli",
-      "lastDay": 10,
+      "name": "@intentsolutionsio/intercom-pack",
+      "lastDay": 7,
+      "lastWeek": 49,
+      "lastMonth": 199
+    },
+    {
+      "name": "@intentsolutionsio/klaviyo-pack",
+      "lastDay": 7,
+      "lastWeek": 53,
+      "lastMonth": 199
+    },
+    {
+      "name": "@intentsolutionsio/klingai-pack",
+      "lastDay": 14,
       "lastWeek": 46,
       "lastMonth": 193
     },
     {
       "name": "@intentsolutionsio/apollo-pack",
-      "lastDay": 7,
-      "lastWeek": 54,
-      "lastMonth": 187
-    },
-    {
-      "name": "@intentsolutionsio/klingai-pack",
-      "lastDay": 9,
-      "lastWeek": 36,
-      "lastMonth": 186
-    },
-    {
-      "name": "@intentsolutionsio/webflow-pack",
-      "lastDay": 7,
-      "lastWeek": 49,
-      "lastMonth": 184
+      "lastDay": 6,
+      "lastWeek": 51,
+      "lastMonth": 185
     },
     {
       "name": "@intentsolutionsio/clari-pack",
-      "lastDay": 10,
-      "lastWeek": 51,
-      "lastMonth": 183
+      "lastDay": 14,
+      "lastWeek": 59,
+      "lastMonth": 182
     },
     {
       "name": "@intentsolutionsio/clerk-pack",
-      "lastDay": 8,
-      "lastWeek": 59,
+      "lastDay": 7,
+      "lastWeek": 60,
+      "lastMonth": 181
+    },
+    {
+      "name": "@intentsolutionsio/webflow-pack",
+      "lastDay": 20,
+      "lastWeek": 63,
       "lastMonth": 180
     },
     {
-      "name": "@intentsolutionsio/hootsuite-pack",
-      "lastDay": 9,
-      "lastWeek": 37,
-      "lastMonth": 176
-    },
-    {
-      "name": "@intentsolutionsio/obsidian-pack",
-      "lastDay": 7,
-      "lastWeek": 56,
-      "lastMonth": 176
-    },
-    {
       "name": "@intentsolutionsio/secret-scanner",
-      "lastDay": 12,
-      "lastWeek": 47,
+      "lastDay": 14,
+      "lastWeek": 59,
+      "lastMonth": 177
+    },
+    {
+      "name": "@intentsolutionsio/jeremy-gcp-starter-examples",
+      "lastDay": 19,
+      "lastWeek": 67,
+      "lastMonth": 176
+    },
+    {
+      "name": "@intentsolutionsio/speak-pack",
+      "lastDay": 7,
+      "lastWeek": 38,
+      "lastMonth": 172
+    },
+    {
+      "name": "@intentsolutionsio/windsurf-pack",
+      "lastDay": 15,
+      "lastWeek": 57,
       "lastMonth": 169
     },
     {
+      "name": "@intentsolutionsio/cursor-pack",
+      "lastDay": 10,
+      "lastWeek": 46,
+      "lastMonth": 166
+    },
+    {
+      "name": "@intentsolutionsio/podium-pack",
+      "lastDay": 9,
+      "lastWeek": 54,
+      "lastMonth": 166
+    },
+    {
+      "name": "@intentsolutionsio/exa-pack",
+      "lastDay": 11,
+      "lastWeek": 48,
+      "lastMonth": 165
+    },
+    {
+      "name": "@intentsolutionsio/hubspot-pack",
+      "lastDay": 7,
+      "lastWeek": 50,
+      "lastMonth": 165
+    },
+    {
       "name": "@intentsolutionsio/apify-pack",
-      "lastDay": 8,
-      "lastWeek": 45,
+      "lastDay": 6,
+      "lastWeek": 44,
       "lastMonth": 164
     },
     {
       "name": "@intentsolutionsio/documenso-pack",
-      "lastDay": 9,
-      "lastWeek": 50,
-      "lastMonth": 163
-    },
-    {
-      "name": "@intentsolutionsio/jeremy-gcp-starter-examples",
-      "lastDay": 13,
-      "lastWeek": 51,
-      "lastMonth": 163
-    },
-    {
-      "name": "@intentsolutionsio/exa-pack",
-      "lastDay": 8,
-      "lastWeek": 44,
-      "lastMonth": 161
-    },
-    {
-      "name": "@intentsolutionsio/wallet-security-auditor",
-      "lastDay": 14,
-      "lastWeek": 39,
-      "lastMonth": 161
-    },
-    {
-      "name": "@intentsolutionsio/windsurf-pack",
-      "lastDay": 11,
-      "lastWeek": 47,
-      "lastMonth": 161
+      "lastDay": 5,
+      "lastWeek": 48,
+      "lastMonth": 162
     },
     {
       "name": "@intentsolutionsio/oraclecloud-pack",
-      "lastDay": 8,
-      "lastWeek": 53,
-      "lastMonth": 159
+      "lastDay": 11,
+      "lastWeek": 57,
+      "lastMonth": 161
+    },
+    {
+      "name": "@intentsolutionsio/salesforce-pack",
+      "lastDay": 14,
+      "lastWeek": 49,
+      "lastMonth": 161
     },
     {
       "name": "@intentsolutionsio/onenote-pack",
-      "lastDay": 6,
-      "lastWeek": 38,
-      "lastMonth": 153
-    },
-    {
-      "name": "@intentsolutionsio/runway-pack",
-      "lastDay": 9,
+      "lastDay": 12,
       "lastWeek": 44,
-      "lastMonth": 153
+      "lastMonth": 159
     },
     {
       "name": "@intentsolutionsio/crypto-derivatives-tracker",
-      "lastDay": 10,
+      "lastDay": 18,
+      "lastWeek": 57,
+      "lastMonth": 158
+    },
+    {
+      "name": "@intentsolutionsio/runway-pack",
+      "lastDay": 11,
+      "lastWeek": 48,
+      "lastMonth": 157
+    },
+    {
+      "name": "@intentsolutionsio/customerio-pack",
+      "lastDay": 9,
       "lastWeek": 43,
+      "lastMonth": 154
+    },
+    {
+      "name": "@intentsolutionsio/fathom-pack",
+      "lastDay": 12,
+      "lastWeek": 47,
+      "lastMonth": 152
+    },
+    {
+      "name": "@intentsolutionsio/lindy-pack",
+      "lastDay": 6,
+      "lastWeek": 37,
       "lastMonth": 150
     },
     {
-      "name": "@intentsolutionsio/lucidchart-pack",
-      "lastDay": 7,
-      "lastWeek": 44,
-      "lastMonth": 148
+      "name": "@intentsolutionsio/replit-pack",
+      "lastDay": 9,
+      "lastWeek": 40,
+      "lastMonth": 149
     },
     {
       "name": "@intentsolutionsio/ai-ml-engineering-pack",
-      "lastDay": 8,
-      "lastWeek": 60,
-      "lastMonth": 146
-    },
-    {
-      "name": "@intentsolutionsio/replit-pack",
-      "lastDay": 6,
-      "lastWeek": 35,
-      "lastMonth": 146
-    },
-    {
-      "name": "@intentsolutionsio/assemblyai-pack",
-      "lastDay": 8,
-      "lastWeek": 40,
-      "lastMonth": 145
-    },
-    {
-      "name": "@intentsolutionsio/ideogram-pack",
-      "lastDay": 7,
-      "lastWeek": 37,
-      "lastMonth": 145
-    },
-    {
-      "name": "@intentsolutionsio/instantly-pack",
-      "lastDay": 7,
-      "lastWeek": 36,
-      "lastMonth": 144
+      "lastDay": 5,
+      "lastWeek": 64,
+      "lastMonth": 148
     },
     {
       "name": "@intentsolutionsio/attio-pack",
-      "lastDay": 7,
-      "lastWeek": 33,
-      "lastMonth": 143
+      "lastDay": 13,
+      "lastWeek": 42,
+      "lastMonth": 148
     },
     {
       "name": "@intentsolutionsio/castai-pack",
-      "lastDay": 6,
-      "lastWeek": 33,
-      "lastMonth": 143
-    },
-    {
-      "name": "@intentsolutionsio/finta-pack",
-      "lastDay": 6,
-      "lastWeek": 47,
-      "lastMonth": 142
-    },
-    {
-      "name": "@intentsolutionsio/linktree-pack",
-      "lastDay": 14,
-      "lastWeek": 46,
-      "lastMonth": 141
+      "lastDay": 11,
+      "lastWeek": 39,
+      "lastMonth": 148
     },
     {
       "name": "@intentsolutionsio/miro-pack",
-      "lastDay": 7,
-      "lastWeek": 35,
-      "lastMonth": 140
+      "lastDay": 14,
+      "lastWeek": 45,
+      "lastMonth": 148
     },
     {
-      "name": "@intentsolutionsio/firecrawl-pack",
-      "lastDay": 6,
-      "lastWeek": 51,
-      "lastMonth": 137
-    },
-    {
-      "name": "@intentsolutionsio/penetration-tester",
-      "lastDay": 6,
-      "lastWeek": 29,
-      "lastMonth": 137
-    },
-    {
-      "name": "@intentsolutionsio/freshie-inventory-manager",
-      "lastDay": 12,
-      "lastWeek": 40,
-      "lastMonth": 135
-    },
-    {
-      "name": "@intentsolutionsio/linear-pack",
+      "name": "@intentsolutionsio/ideogram-pack",
       "lastDay": 9,
-      "lastWeek": 37,
-      "lastMonth": 135
-    },
-    {
-      "name": "@intentsolutionsio/ollama-local-ai",
-      "lastDay": 10,
-      "lastWeek": 29,
-      "lastMonth": 135
-    },
-    {
-      "name": "@intentsolutionsio/snowflake-pack",
-      "lastDay": 7,
-      "lastWeek": 48,
-      "lastMonth": 135
-    },
-    {
-      "name": "@intentsolutionsio/serpapi-pack",
-      "lastDay": 8,
       "lastWeek": 42,
-      "lastMonth": 133
+      "lastMonth": 147
     },
     {
-      "name": "@intentsolutionsio/langfuse-pack",
-      "lastDay": 7,
-      "lastWeek": 38,
-      "lastMonth": 131
+      "name": "@intentsolutionsio/linktree-pack",
+      "lastDay": 11,
+      "lastWeek": 51,
+      "lastMonth": 146
     },
     {
-      "name": "@intentsolutionsio/deepgram-pack",
-      "lastDay": 6,
+      "name": "@intentsolutionsio/lokalise-pack",
+      "lastDay": 5,
       "lastWeek": 39,
-      "lastMonth": 128
-    },
-    {
-      "name": "@intentsolutionsio/flyio-pack",
-      "lastDay": 6,
-      "lastWeek": 35,
-      "lastMonth": 128
+      "lastMonth": 145
     },
     {
       "name": "@intentsolutionsio/guidewire-pack",
       "lastDay": 23,
-      "lastWeek": 48,
-      "lastMonth": 127
+      "lastWeek": 67,
+      "lastMonth": 144
     },
     {
-      "name": "@intentsolutionsio/techsmith-pack",
+      "name": "@intentsolutionsio/assemblyai-pack",
       "lastDay": 5,
-      "lastWeek": 31,
-      "lastMonth": 127
+      "lastWeek": 40,
+      "lastMonth": 143
     },
     {
-      "name": "@intentsolutionsio/veeva-pack",
-      "lastDay": 6,
-      "lastWeek": 29,
-      "lastMonth": 127
+      "name": "@intentsolutionsio/firecrawl-pack",
+      "lastDay": 10,
+      "lastWeek": 50,
+      "lastMonth": 141
+    },
+    {
+      "name": "@intentsolutionsio/instantly-pack",
+      "lastDay": 4,
+      "lastWeek": 36,
+      "lastMonth": 141
+    },
+    {
+      "name": "@intentsolutionsio/brightdata-pack",
+      "lastDay": 9,
+      "lastWeek": 38,
+      "lastMonth": 139
+    },
+    {
+      "name": "@intentsolutionsio/finta-pack",
+      "lastDay": 3,
+      "lastWeek": 46,
+      "lastMonth": 139
+    },
+    {
+      "name": "@intentsolutionsio/maintainx-pack",
+      "lastDay": 3,
+      "lastWeek": 36,
+      "lastMonth": 139
+    },
+    {
+      "name": "@intentsolutionsio/langfuse-pack",
+      "lastDay": 13,
+      "lastWeek": 46,
+      "lastMonth": 137
+    },
+    {
+      "name": "@intentsolutionsio/mindtickle-pack",
+      "lastDay": 13,
+      "lastWeek": 45,
+      "lastMonth": 137
+    },
+    {
+      "name": "@intentsolutionsio/deepgram-pack",
+      "lastDay": 14,
+      "lastWeek": 49,
+      "lastMonth": 135
+    },
+    {
+      "name": "@intentsolutionsio/linear-pack",
+      "lastDay": 3,
+      "lastWeek": 36,
+      "lastMonth": 132
     },
     {
       "name": "@intentsolutionsio/abridge-pack",
-      "lastDay": 6,
+      "lastDay": 13,
+      "lastWeek": 44,
+      "lastMonth": 131
+    },
+    {
+      "name": "@intentsolutionsio/flyio-pack",
+      "lastDay": 9,
+      "lastWeek": 39,
+      "lastMonth": 129
+    },
+    {
+      "name": "@intentsolutionsio/sentry-pack",
+      "lastDay": 7,
       "lastWeek": 35,
-      "lastMonth": 125
+      "lastMonth": 128
     },
     {
-      "name": "@intentsolutionsio/quicknode-pack",
-      "lastDay": 6,
+      "name": "@intentsolutionsio/techsmith-pack",
+      "lastDay": 8,
       "lastWeek": 34,
+      "lastMonth": 128
+    },
+    {
+      "name": "@intentsolutionsio/veeva-pack",
+      "lastDay": 7,
+      "lastWeek": 32,
+      "lastMonth": 127
+    },
+    {
+      "name": "@intentsolutionsio/fireflies-pack",
+      "lastDay": 14,
+      "lastWeek": 42,
       "lastMonth": 125
     },
     {
-      "name": "@intentsolutionsio/skill-creator",
-      "lastDay": 11,
-      "lastWeek": 33,
+      "name": "@intentsolutionsio/coderabbit-pack",
+      "lastDay": 8,
+      "lastWeek": 48,
+      "lastMonth": 124
+    },
+    {
+      "name": "@intentsolutionsio/excel-analyst-pro",
+      "lastDay": 14,
+      "lastWeek": 39,
       "lastMonth": 123
     },
     {
-      "name": "@intentsolutionsio/juicebox-pack",
-      "lastDay": 7,
-      "lastWeek": 35,
+      "name": "@intentsolutionsio/bamboohr-pack",
+      "lastDay": 13,
+      "lastWeek": 52,
       "lastMonth": 121
     },
     {
-      "name": "@intentsolutionsio/hex-pack",
-      "lastDay": 6,
-      "lastWeek": 30,
+      "name": "@intentsolutionsio/openbb-terminal",
+      "lastDay": 11,
+      "lastWeek": 37,
       "lastMonth": 120
+    },
+    {
+      "name": "@intentsolutionsio/fondo-pack",
+      "lastDay": 9,
+      "lastWeek": 35,
+      "lastMonth": 119
     },
     {
       "name": "@intentsolutionsio/canva-pack",
@@ -445,1444 +481,1528 @@
       "lastMonth": 117
     },
     {
-      "name": "@intentsolutionsio/fireflies-pack",
-      "lastDay": 6,
-      "lastWeek": 32,
-      "lastMonth": 117
-    },
-    {
-      "name": "@intentsolutionsio/fondo-pack",
-      "lastDay": 6,
-      "lastWeek": 30,
+      "name": "@intentsolutionsio/framecraft",
+      "lastDay": 20,
+      "lastWeek": 84,
       "lastMonth": 116
     },
     {
-      "name": "@intentsolutionsio/openbb-terminal",
-      "lastDay": 6,
-      "lastWeek": 27,
+      "name": "@intentsolutionsio/salesloft-pack",
+      "lastDay": 11,
+      "lastWeek": 40,
       "lastMonth": 115
     },
     {
-      "name": "@intentsolutionsio/bamboohr-pack",
-      "lastDay": 6,
-      "lastWeek": 43,
-      "lastMonth": 114
-    },
-    {
-      "name": "@intentsolutionsio/evernote-pack",
-      "lastDay": 8,
-      "lastWeek": 34,
-      "lastMonth": 114
-    },
-    {
-      "name": "@intentsolutionsio/excel-analyst-pro",
-      "lastDay": 7,
-      "lastWeek": 27,
-      "lastMonth": 114
+      "name": "@intentsolutionsio/vercel-pack",
+      "lastDay": 14,
+      "lastWeek": 41,
+      "lastMonth": 115
     },
     {
       "name": "@intentsolutionsio/figma-pack",
-      "lastDay": 7,
-      "lastWeek": 33,
-      "lastMonth": 114
+      "lastDay": 5,
+      "lastWeek": 34,
+      "lastMonth": 113
     },
     {
       "name": "@intentsolutionsio/adobe-pack",
-      "lastDay": 8,
-      "lastWeek": 36,
+      "lastDay": 9,
+      "lastWeek": 41,
+      "lastMonth": 112
+    },
+    {
+      "name": "@intentsolutionsio/grammarly-pack",
+      "lastDay": 7,
+      "lastWeek": 35,
       "lastMonth": 111
     },
     {
       "name": "@intentsolutionsio/stackblitz-pack",
-      "lastDay": 6,
-      "lastWeek": 32,
-      "lastMonth": 111
+      "lastDay": 5,
+      "lastWeek": 33,
+      "lastMonth": 110
+    },
+    {
+      "name": "@intentsolutionsio/twinmind-pack",
+      "lastDay": 13,
+      "lastWeek": 43,
+      "lastMonth": 110
     },
     {
       "name": "@intentsolutionsio/ai-sdk-agents",
-      "lastDay": 6,
-      "lastWeek": 20,
+      "lastDay": 5,
+      "lastWeek": 24,
       "lastMonth": 109
     },
     {
-      "name": "@intentsolutionsio/posthog-pack",
-      "lastDay": 8,
-      "lastWeek": 33,
-      "lastMonth": 107
+      "name": "@intentsolutionsio/jeremy-genkit-terraform",
+      "lastDay": 11,
+      "lastWeek": 36,
+      "lastMonth": 109
     },
     {
-      "name": "@intentsolutionsio/vercel-pack",
-      "lastDay": 6,
-      "lastWeek": 31,
-      "lastMonth": 107
+      "name": "@intentsolutionsio/clickup-pack",
+      "lastDay": 7,
+      "lastWeek": 35,
+      "lastMonth": 106
     },
     {
-      "name": "@intentsolutionsio/remofirst-pack",
-      "lastDay": 6,
+      "name": "@intentsolutionsio/flexport-pack",
+      "lastDay": 3,
       "lastWeek": 32,
       "lastMonth": 106
     },
     {
+      "name": "@intentsolutionsio/posthog-pack",
+      "lastDay": 5,
+      "lastWeek": 34,
+      "lastMonth": 106
+    },
+    {
       "name": "@intentsolutionsio/procore-pack",
-      "lastDay": 6,
-      "lastWeek": 30,
-      "lastMonth": 105
-    },
-    {
-      "name": "@intentsolutionsio/jeremy-genkit-terraform",
-      "lastDay": 2,
-      "lastWeek": 27,
-      "lastMonth": 104
-    },
-    {
-      "name": "@intentsolutionsio/navan-pack",
-      "lastDay": 6,
-      "lastWeek": 30,
-      "lastMonth": 104
-    },
-    {
-      "name": "@intentsolutionsio/persona-pack",
       "lastDay": 7,
-      "lastWeek": 31,
-      "lastMonth": 104
+      "lastWeek": 33,
+      "lastMonth": 106
     },
     {
       "name": "@intentsolutionsio/ramp-pack",
       "lastDay": 7,
-      "lastWeek": 33,
-      "lastMonth": 103
-    },
-    {
-      "name": "@intentsolutionsio/twinmind-pack",
-      "lastDay": 8,
-      "lastWeek": 34,
-      "lastMonth": 103
-    },
-    {
-      "name": "@intentsolutionsio/workhuman-pack",
-      "lastDay": 5,
-      "lastWeek": 29,
-      "lastMonth": 102
+      "lastWeek": 35,
+      "lastMonth": 104
     },
     {
       "name": "@intentsolutionsio/terraform-module-builder",
-      "lastDay": 2,
-      "lastWeek": 23,
-      "lastMonth": 99
+      "lastDay": 7,
+      "lastWeek": 30,
+      "lastMonth": 102
+    },
+    {
+      "name": "@intentsolutionsio/persona-pack",
+      "lastDay": 3,
+      "lastWeek": 30,
+      "lastMonth": 101
     },
     {
       "name": "@intentsolutionsio/wispr-pack",
-      "lastDay": 4,
-      "lastWeek": 27,
-      "lastMonth": 98
+      "lastDay": 7,
+      "lastWeek": 30,
+      "lastMonth": 100
     },
     {
       "name": "@intentsolutionsio/general-legal-assistant",
+      "lastDay": 3,
+      "lastWeek": 31,
+      "lastMonth": 93
+    },
+    {
+      "name": "@intentsolutionsio/travel-assistant",
+      "lastDay": 7,
+      "lastWeek": 29,
+      "lastMonth": 91
+    },
+    {
+      "name": "@intentsolutionsio/fairdb-ops-manager",
       "lastDay": 6,
-      "lastWeek": 30,
-      "lastMonth": 96
+      "lastWeek": 23,
+      "lastMonth": 90
+    },
+    {
+      "name": "@intentsolutionsio/jeremy-genkit-pro",
+      "lastDay": 15,
+      "lastWeek": 39,
+      "lastMonth": 89
     },
     {
       "name": "@intentsolutionsio/local-tts",
       "lastDay": 4,
-      "lastWeek": 19,
-      "lastMonth": 94
-    },
-    {
-      "name": "@intentsolutionsio/whale-alert-monitor",
-      "lastDay": 6,
-      "lastWeek": 24,
-      "lastMonth": 90
-    },
-    {
-      "name": "@intentsolutionsio/travel-assistant",
-      "lastDay": 8,
       "lastWeek": 22,
-      "lastMonth": 89
-    },
-    {
-      "name": "@intentsolutionsio/fairdb-ops-manager",
-      "lastDay": 5,
-      "lastWeek": 17,
-      "lastMonth": 87
-    },
-    {
-      "name": "@intentsolutionsio/gamma-pack",
-      "lastDay": 4,
-      "lastWeek": 32,
-      "lastMonth": 81
-    },
-    {
-      "name": "@intentsolutionsio/000-jeremy-content-consistency-validator",
-      "lastDay": 7,
-      "lastWeek": 17,
-      "lastMonth": 80
-    },
-    {
-      "name": "@intentsolutionsio/defi-yield-optimizer",
-      "lastDay": 5,
-      "lastWeek": 16,
-      "lastMonth": 79
-    },
-    {
-      "name": "@intentsolutionsio/secrets-manager-integrator",
-      "lastDay": 8,
-      "lastWeek": 21,
-      "lastMonth": 79
+      "lastMonth": 88
     },
     {
       "name": "@intentsolutionsio/validate-plugin",
       "lastDay": 13,
-      "lastWeek": 25,
-      "lastMonth": 79
+      "lastWeek": 38,
+      "lastMonth": 88
     },
     {
-      "name": "@intentsolutionsio/jeremy-genkit-pro",
-      "lastDay": 7,
+      "name": "@intentsolutionsio/wondelai-ux-heuristics",
+      "lastDay": 16,
+      "lastWeek": 39,
+      "lastMonth": 87
+    },
+    {
+      "name": "@intentsolutionsio/ccpi",
+      "lastDay": 18,
+      "lastWeek": 38,
+      "lastMonth": 85
+    },
+    {
+      "name": "@intentsolutionsio/whale-alert-monitor",
+      "lastDay": 5,
+      "lastWeek": 27,
+      "lastMonth": 85
+    },
+    {
+      "name": "@intentsolutionsio/000-jeremy-content-consistency-validator",
+      "lastDay": 6,
+      "lastWeek": 23,
+      "lastMonth": 84
+    },
+    {
+      "name": "@intentsolutionsio/defi-yield-optimizer",
+      "lastDay": 10,
       "lastWeek": 26,
+      "lastMonth": 84
+    },
+    {
+      "name": "@intentsolutionsio/wondelai-obviously-awesome",
+      "lastDay": 13,
+      "lastWeek": 34,
+      "lastMonth": 81
+    },
+    {
+      "name": "@intentsolutionsio/market-price-tracker",
+      "lastDay": 14,
+      "lastWeek": 37,
+      "lastMonth": 80
+    },
+    {
+      "name": "@intentsolutionsio/security-pro-pack",
+      "lastDay": 10,
+      "lastWeek": 29,
+      "lastMonth": 78
+    },
+    {
+      "name": "@intentsolutionsio/cross-chain-bridge-monitor",
+      "lastDay": 15,
+      "lastWeek": 39,
       "lastMonth": 77
     },
     {
-      "name": "@intentsolutionsio/clay-pack",
-      "lastDay": 4,
-      "lastWeek": 14,
+      "name": "@intentsolutionsio/gamma-pack",
+      "lastDay": 1,
+      "lastWeek": 29,
+      "lastMonth": 77
+    },
+    {
+      "name": "@intentsolutionsio/wondelai-ios-hig-design",
+      "lastDay": 7,
+      "lastWeek": 23,
+      "lastMonth": 77
+    },
+    {
+      "name": "@intentsolutionsio/wondelai-hundred-million-offers",
+      "lastDay": 10,
+      "lastWeek": 25,
       "lastMonth": 76
+    },
+    {
+      "name": "@intentsolutionsio/wondelai-scorecard-marketing",
+      "lastDay": 16,
+      "lastWeek": 30,
+      "lastMonth": 76
+    },
+    {
+      "name": "@intentsolutionsio/clay-pack",
+      "lastDay": 1,
+      "lastWeek": 12,
+      "lastMonth": 75
     },
     {
       "name": "@intentsolutionsio/004-jeremy-google-cloud-agent-sdk",
       "lastDay": 4,
-      "lastWeek": 13,
-      "lastMonth": 74
+      "lastWeek": 17,
+      "lastMonth": 73
     },
     {
-      "name": "@intentsolutionsio/wondelai-ux-heuristics",
-      "lastDay": 14,
+      "name": "@intentsolutionsio/database-index-advisor",
+      "lastDay": 5,
       "lastWeek": 23,
       "lastMonth": 73
     },
     {
-      "name": "@intentsolutionsio/wondelai-ios-hig-design",
-      "lastDay": 5,
-      "lastWeek": 16,
+      "name": "@intentsolutionsio/api-batch-processor",
+      "lastDay": 11,
+      "lastWeek": 30,
       "lastMonth": 72
     },
     {
-      "name": "@intentsolutionsio/ccpi",
+      "name": "@intentsolutionsio/claude-reflect",
+      "lastDay": 11,
+      "lastWeek": 28,
+      "lastMonth": 72
+    },
+    {
+      "name": "@intentsolutionsio/executive-assistant-skills",
+      "lastDay": 11,
+      "lastWeek": 31,
+      "lastMonth": 72
+    },
+    {
+      "name": "@intentsolutionsio/nosql-data-modeler",
+      "lastDay": 16,
+      "lastWeek": 42,
+      "lastMonth": 72
+    },
+    {
+      "name": "@intentsolutionsio/severity1-marketplace",
+      "lastDay": 10,
+      "lastWeek": 34,
+      "lastMonth": 72
+    },
+    {
+      "name": "@intentsolutionsio/wallet-portfolio-tracker",
+      "lastDay": 1,
+      "lastWeek": 18,
+      "lastMonth": 72
+    },
+    {
+      "name": "@intentsolutionsio/anthropic-pack",
+      "lastDay": 1,
+      "lastWeek": 17,
+      "lastMonth": 71
+    },
+    {
+      "name": "@intentsolutionsio/geepers-agents",
+      "lastDay": 10,
+      "lastWeek": 28,
+      "lastMonth": 71
+    },
+    {
+      "name": "@intentsolutionsio/jeremy-firestore",
+      "lastDay": 8,
+      "lastWeek": 36,
+      "lastMonth": 71
+    },
+    {
+      "name": "@intentsolutionsio/trading-strategy-backtester",
       "lastDay": 5,
-      "lastWeek": 22,
+      "lastWeek": 17,
+      "lastMonth": 71
+    },
+    {
+      "name": "@intentsolutionsio/wondelai-made-to-stick",
+      "lastDay": 16,
+      "lastWeek": 30,
       "lastMonth": 71
     },
     {
       "name": "@intentsolutionsio/creator-studio-pack",
-      "lastDay": 5,
-      "lastWeek": 14,
-      "lastMonth": 71
-    },
-    {
-      "name": "@intentsolutionsio/database-index-advisor",
       "lastDay": 4,
-      "lastWeek": 20,
-      "lastMonth": 71
-    },
-    {
-      "name": "@intentsolutionsio/security-pro-pack",
-      "lastDay": 5,
-      "lastWeek": 19,
+      "lastWeek": 18,
       "lastMonth": 70
     },
     {
-      "name": "@intentsolutionsio/trading-strategy-backtester",
-      "lastDay": 4,
-      "lastWeek": 12,
+      "name": "@intentsolutionsio/n8n-workflow-designer",
+      "lastDay": 1,
+      "lastWeek": 16,
       "lastMonth": 70
     },
     {
-      "name": "@intentsolutionsio/wondelai-obviously-awesome",
-      "lastDay": 11,
-      "lastWeek": 21,
+      "name": "@intentsolutionsio/wondelai-lean-startup",
+      "lastDay": 13,
+      "lastWeek": 28,
+      "lastMonth": 70
+    },
+    {
+      "name": "@intentsolutionsio/wondelai-web-typography",
+      "lastDay": 16,
+      "lastWeek": 30,
       "lastMonth": 70
     },
     {
       "name": "@intentsolutionsio/glean-pack",
-      "lastDay": 8,
-      "lastWeek": 20,
-      "lastMonth": 68
-    },
-    {
-      "name": "@intentsolutionsio/market-price-tracker",
-      "lastDay": 7,
+      "lastDay": 3,
       "lastWeek": 23,
-      "lastMonth": 68
+      "lastMonth": 69
     },
     {
-      "name": "@intentsolutionsio/token-launch-tracker",
-      "lastDay": 5,
-      "lastWeek": 17,
-      "lastMonth": 68
+      "name": "@intentsolutionsio/wondelai-design-sprint",
+      "lastDay": 16,
+      "lastWeek": 30,
+      "lastMonth": 69
     },
     {
-      "name": "@intentsolutionsio/geepers-agents",
-      "lastDay": 5,
-      "lastWeek": 18,
-      "lastMonth": 67
-    },
-    {
-      "name": "@intentsolutionsio/claude-reflect",
-      "lastDay": 6,
-      "lastWeek": 18,
-      "lastMonth": 66
-    },
-    {
-      "name": "@intentsolutionsio/jeremy-firestore",
-      "lastDay": 6,
-      "lastWeek": 29,
-      "lastMonth": 66
-    },
-    {
-      "name": "@intentsolutionsio/cross-chain-bridge-monitor",
-      "lastDay": 8,
-      "lastWeek": 24,
-      "lastMonth": 64
-    },
-    {
-      "name": "@intentsolutionsio/neural-network-builder",
-      "lastDay": 4,
-      "lastWeek": 16,
-      "lastMonth": 64
-    },
-    {
-      "name": "@intentsolutionsio/severity1-marketplace",
-      "lastDay": 15,
-      "lastWeek": 24,
-      "lastMonth": 64
-    },
-    {
-      "name": "@intentsolutionsio/api-batch-processor",
-      "lastDay": 7,
-      "lastWeek": 19,
-      "lastMonth": 63
-    },
-    {
-      "name": "@intentsolutionsio/executive-assistant-skills",
-      "lastDay": 4,
-      "lastWeek": 22,
-      "lastMonth": 63
-    },
-    {
-      "name": "@intentsolutionsio/crypto-tax-calculator",
-      "lastDay": 4,
-      "lastWeek": 14,
-      "lastMonth": 62
-    },
-    {
-      "name": "@intentsolutionsio/wondelai-drive-motivation",
-      "lastDay": 5,
-      "lastWeek": 15,
-      "lastMonth": 62
-    },
-    {
-      "name": "@intentsolutionsio/devops-automation-pack",
-      "lastDay": 5,
-      "lastWeek": 20,
-      "lastMonth": 61
-    },
-    {
-      "name": "@intentsolutionsio/wondelai-influence-psychology",
-      "lastDay": 8,
-      "lastWeek": 17,
-      "lastMonth": 61
-    },
-    {
-      "name": "@intentsolutionsio/wondelai-storybrand-messaging",
-      "lastDay": 8,
-      "lastWeek": 18,
-      "lastMonth": 61
-    },
-    {
-      "name": "@intentsolutionsio/box-cloud-filesystem",
-      "lastDay": 9,
-      "lastWeek": 20,
-      "lastMonth": 60
-    },
-    {
-      "name": "@intentsolutionsio/claude-memory-kit",
+      "name": "@intentsolutionsio/wondelai-refactoring-ui",
       "lastDay": 13,
-      "lastWeek": 24,
-      "lastMonth": 60
-    },
-    {
-      "name": "@intentsolutionsio/overnight-dev",
-      "lastDay": 9,
-      "lastWeek": 19,
-      "lastMonth": 60
-    },
-    {
-      "name": "@intentsolutionsio/orm-code-generator",
-      "lastDay": 5,
-      "lastWeek": 31,
-      "lastMonth": 60
+      "lastWeek": 27,
+      "lastMonth": 69
     },
     {
       "name": "@intentsolutionsio/wondelai-one-page-marketing",
+      "lastDay": 10,
+      "lastWeek": 27,
+      "lastMonth": 68
+    },
+    {
+      "name": "@intentsolutionsio/wondelai-top-design",
+      "lastDay": 13,
+      "lastWeek": 27,
+      "lastMonth": 68
+    },
+    {
+      "name": "@intentsolutionsio/mutation-test-runner",
+      "lastDay": 16,
+      "lastWeek": 30,
+      "lastMonth": 67
+    },
+    {
+      "name": "@intentsolutionsio/wondelai-drive-motivation",
+      "lastDay": 7,
+      "lastWeek": 21,
+      "lastMonth": 67
+    },
+    {
+      "name": "@intentsolutionsio/gastown",
+      "lastDay": 13,
+      "lastWeek": 28,
+      "lastMonth": 66
+    },
+    {
+      "name": "@intentsolutionsio/token-launch-tracker",
+      "lastDay": 2,
+      "lastWeek": 17,
+      "lastMonth": 66
+    },
+    {
+      "name": "@intentsolutionsio/make-scenario-builder",
+      "lastDay": 4,
+      "lastWeek": 26,
+      "lastMonth": 65
+    },
+    {
+      "name": "@intentsolutionsio/overnight-dev",
+      "lastDay": 7,
+      "lastWeek": 26,
+      "lastMonth": 65
+    },
+    {
+      "name": "@intentsolutionsio/disaster-recovery-planner",
+      "lastDay": 7,
+      "lastWeek": 22,
+      "lastMonth": 64
+    },
+    {
+      "name": "@intentsolutionsio/hyperparameter-tuner",
+      "lastDay": 11,
+      "lastWeek": 23,
+      "lastMonth": 64
+    },
+    {
+      "name": "@intentsolutionsio/jeremy-plugin-tool",
+      "lastDay": 16,
+      "lastWeek": 34,
+      "lastMonth": 64
+    },
+    {
+      "name": "@intentsolutionsio/wondelai-cro-methodology",
+      "lastDay": 7,
+      "lastWeek": 24,
+      "lastMonth": 64
+    },
+    {
+      "name": "@intentsolutionsio/wondelai-traction-eos",
+      "lastDay": 10,
+      "lastWeek": 23,
+      "lastMonth": 64
+    },
+    {
+      "name": "@intentsolutionsio/ci-cd-pipeline-builder",
+      "lastDay": 11,
+      "lastWeek": 27,
+      "lastMonth": 63
+    },
+    {
+      "name": "@intentsolutionsio/neural-network-builder",
+      "lastDay": 1,
+      "lastWeek": 17,
+      "lastMonth": 63
+    },
+    {
+      "name": "@intentsolutionsio/wondelai-hooked-ux",
+      "lastDay": 7,
+      "lastWeek": 21,
+      "lastMonth": 63
+    },
+    {
+      "name": "@intentsolutionsio/ai-ethics-validator",
+      "lastDay": 9,
+      "lastWeek": 21,
+      "lastMonth": 62
+    },
+    {
+      "name": "@intentsolutionsio/container-registry-manager",
+      "lastDay": 9,
+      "lastWeek": 27,
+      "lastMonth": 62
+    },
+    {
+      "name": "@intentsolutionsio/infrastructure-as-code-generator",
+      "lastDay": 1,
+      "lastWeek": 16,
+      "lastMonth": 62
+    },
+    {
+      "name": "@intentsolutionsio/orm-code-generator",
+      "lastDay": 4,
+      "lastWeek": 35,
+      "lastMonth": 62
+    },
+    {
+      "name": "@intentsolutionsio/performance-test-suite",
+      "lastDay": 16,
+      "lastWeek": 34,
+      "lastMonth": 62
+    },
+    {
+      "name": "@intentsolutionsio/vibe-guide",
+      "lastDay": 16,
+      "lastWeek": 31,
+      "lastMonth": 62
+    },
+    {
+      "name": "@intentsolutionsio/data-privacy-scanner",
+      "lastDay": 9,
+      "lastWeek": 21,
+      "lastMonth": 61
+    },
+    {
+      "name": "@intentsolutionsio/memory-leak-detector",
+      "lastDay": 11,
+      "lastWeek": 25,
+      "lastMonth": 61
+    },
+    {
+      "name": "@intentsolutionsio/wondelai-predictable-revenue",
+      "lastDay": 7,
+      "lastWeek": 20,
+      "lastMonth": 61
+    },
+    {
+      "name": "@intentsolutionsio/fullstack-starter-pack",
       "lastDay": 8,
+      "lastWeek": 25,
+      "lastMonth": 60
+    },
+    {
+      "name": "@intentsolutionsio/wondelai-blue-ocean-strategy",
+      "lastDay": 4,
+      "lastWeek": 18,
+      "lastMonth": 60
+    },
+    {
+      "name": "@intentsolutionsio/wondelai-jobs-to-be-done",
+      "lastDay": 4,
       "lastWeek": 17,
       "lastMonth": 60
     },
     {
-      "name": "@intentsolutionsio/wondelai-cro-methodology",
-      "lastDay": 8,
-      "lastWeek": 17,
+      "name": "@intentsolutionsio/ai-commit-gen",
+      "lastDay": 11,
+      "lastWeek": 24,
       "lastMonth": 59
     },
     {
-      "name": "@intentsolutionsio/wondelai-negotiation",
-      "lastDay": 5,
-      "lastWeek": 14,
+      "name": "@intentsolutionsio/anomaly-detection-system",
+      "lastDay": 7,
+      "lastWeek": 21,
       "lastMonth": 59
     },
     {
-      "name": "@intentsolutionsio/wondelai-lean-startup",
-      "lastDay": 5,
-      "lastWeek": 15,
+      "name": "@intentsolutionsio/backup-strategy-implementor",
+      "lastDay": 9,
+      "lastWeek": 22,
       "lastMonth": 59
     },
     {
       "name": "@intentsolutionsio/classification-model-builder",
-      "lastDay": 4,
-      "lastWeek": 14,
-      "lastMonth": 58
+      "lastDay": 3,
+      "lastWeek": 17,
+      "lastMonth": 59
     },
     {
       "name": "@intentsolutionsio/database-backup-automator",
-      "lastDay": 6,
-      "lastWeek": 21,
-      "lastMonth": 58
-    },
-    {
-      "name": "@intentsolutionsio/nosql-data-modeler",
-      "lastDay": 15,
-      "lastWeek": 26,
-      "lastMonth": 58
-    },
-    {
-      "name": "@intentsolutionsio/wondelai-blue-ocean-strategy",
       "lastDay": 5,
-      "lastWeek": 14,
+      "lastWeek": 25,
+      "lastMonth": 59
+    },
+    {
+      "name": "@intentsolutionsio/query-performance-analyzer",
+      "lastDay": 13,
+      "lastWeek": 30,
+      "lastMonth": 59
+    },
+    {
+      "name": "@intentsolutionsio/test-data-generator",
+      "lastDay": 13,
+      "lastWeek": 29,
+      "lastMonth": 59
+    },
+    {
+      "name": "@intentsolutionsio/wondelai-contagious",
+      "lastDay": 4,
+      "lastWeek": 18,
       "lastMonth": 58
     },
     {
-      "name": "@intentsolutionsio/wondelai-hooked-ux",
-      "lastDay": 5,
-      "lastWeek": 14,
-      "lastMonth": 58
-    },
-    {
-      "name": "@intentsolutionsio/wondelai-jobs-to-be-done",
-      "lastDay": 5,
-      "lastWeek": 13,
-      "lastMonth": 58
-    },
-    {
-      "name": "@intentsolutionsio/wondelai-refactoring-ui",
-      "lastDay": 5,
-      "lastWeek": 14,
-      "lastMonth": 58
-    },
-    {
-      "name": "@intentsolutionsio/wondelai-made-to-stick",
-      "lastDay": 5,
-      "lastWeek": 14,
+      "name": "@intentsolutionsio/claude-memory-kit",
+      "lastDay": 1,
+      "lastWeek": 25,
       "lastMonth": 57
     },
     {
-      "name": "@intentsolutionsio/wondelai-top-design",
-      "lastDay": 5,
-      "lastWeek": 14,
+      "name": "@intentsolutionsio/cpu-usage-monitor",
+      "lastDay": 11,
+      "lastWeek": 28,
       "lastMonth": 57
     },
     {
-      "name": "@intentsolutionsio/api-fuzzer",
-      "lastDay": 5,
-      "lastWeek": 17,
-      "lastMonth": 56
+      "name": "@intentsolutionsio/database-test-manager",
+      "lastDay": 11,
+      "lastWeek": 29,
+      "lastMonth": 57
     },
     {
-      "name": "@intentsolutionsio/data-validation-engine",
-      "lastDay": 8,
+      "name": "@intentsolutionsio/options-flow-analyzer",
+      "lastDay": 9,
       "lastWeek": 20,
-      "lastMonth": 56
-    },
-    {
-      "name": "@intentsolutionsio/jeremy-google-adk",
-      "lastDay": 4,
-      "lastWeek": 14,
-      "lastMonth": 56
-    },
-    {
-      "name": "@intentsolutionsio/wondelai-predictable-revenue",
-      "lastDay": 5,
-      "lastWeek": 13,
-      "lastMonth": 56
-    },
-    {
-      "name": "@intentsolutionsio/wondelai-traction-eos",
-      "lastDay": 5,
-      "lastWeek": 13,
-      "lastMonth": 56
-    },
-    {
-      "name": "@intentsolutionsio/wondelai-web-typography",
-      "lastDay": 5,
-      "lastWeek": 14,
-      "lastMonth": 56
-    },
-    {
-      "name": "@intentsolutionsio/ai-ethics-validator",
-      "lastDay": 4,
-      "lastWeek": 12,
-      "lastMonth": 55
-    },
-    {
-      "name": "@intentsolutionsio/gastown",
-      "lastDay": 5,
-      "lastWeek": 15,
-      "lastMonth": 55
-    },
-    {
-      "name": "@intentsolutionsio/hyperparameter-tuner",
-      "lastDay": 5,
-      "lastWeek": 12,
-      "lastMonth": 55
-    },
-    {
-      "name": "@intentsolutionsio/mattyp-changelog",
-      "lastDay": 6,
-      "lastWeek": 20,
-      "lastMonth": 55
+      "lastMonth": 57
     },
     {
       "name": "@intentsolutionsio/wondelai-design-everyday-things",
-      "lastDay": 5,
-      "lastWeek": 14,
+      "lastDay": 4,
+      "lastWeek": 18,
+      "lastMonth": 57
+    },
+    {
+      "name": "@intentsolutionsio/sql-query-optimizer",
+      "lastDay": 13,
+      "lastWeek": 25,
+      "lastMonth": 56
+    },
+    {
+      "name": "@intentsolutionsio/time-series-forecaster",
+      "lastDay": 11,
+      "lastWeek": 30,
+      "lastMonth": 56
+    },
+    {
+      "name": "@intentsolutionsio/transfer-learning-adapter",
+      "lastDay": 9,
+      "lastWeek": 22,
+      "lastMonth": 56
+    },
+    {
+      "name": "@intentsolutionsio/xss-vulnerability-scanner",
+      "lastDay": 11,
+      "lastWeek": 23,
+      "lastMonth": 56
+    },
+    {
+      "name": "@intentsolutionsio/brand-strategy-framework",
+      "lastDay": 9,
+      "lastWeek": 23,
       "lastMonth": 55
     },
     {
-      "name": "@intentsolutionsio/data-privacy-scanner",
-      "lastDay": 4,
-      "lastWeek": 12,
+      "name": "@intentsolutionsio/bottleneck-detector",
+      "lastDay": 9,
+      "lastWeek": 24,
       "lastMonth": 54
     },
     {
-      "name": "@intentsolutionsio/nlp-text-analyzer",
-      "lastDay": 6,
+      "name": "@intentsolutionsio/capacity-planning-analyzer",
+      "lastDay": 11,
+      "lastWeek": 27,
+      "lastMonth": 54
+    },
+    {
+      "name": "@intentsolutionsio/crypto-portfolio-tracker",
+      "lastDay": 4,
+      "lastWeek": 17,
+      "lastMonth": 54
+    },
+    {
+      "name": "@intentsolutionsio/deployment-rollback-manager",
+      "lastDay": 9,
+      "lastWeek": 21,
+      "lastMonth": 54
+    },
+    {
+      "name": "@intentsolutionsio/liquidity-pool-analyzer",
+      "lastDay": 1,
       "lastWeek": 14,
       "lastMonth": 54
     },
     {
-      "name": "@intentsolutionsio/backup-strategy-implementor",
-      "lastDay": 4,
+      "name": "@intentsolutionsio/mattyp-changelog",
+      "lastDay": 1,
+      "lastWeek": 21,
+      "lastMonth": 54
+    },
+    {
+      "name": "@intentsolutionsio/sugar",
+      "lastDay": 9,
+      "lastWeek": 25,
+      "lastMonth": 54
+    },
+    {
+      "name": "@intentsolutionsio/api-authentication-builder",
+      "lastDay": 11,
+      "lastWeek": 24,
+      "lastMonth": 53
+    },
+    {
+      "name": "@intentsolutionsio/b12-claude-plugin",
+      "lastDay": 9,
+      "lastWeek": 25,
+      "lastMonth": 53
+    },
+    {
+      "name": "@intentsolutionsio/database-deadlock-detector",
+      "lastDay": 10,
+      "lastWeek": 25,
+      "lastMonth": 53
+    },
+    {
+      "name": "@intentsolutionsio/experiment-tracking-setup",
+      "lastDay": 5,
+      "lastWeek": 20,
+      "lastMonth": 53
+    },
+    {
+      "name": "@intentsolutionsio/gitops-workflow-builder",
+      "lastDay": 11,
+      "lastWeek": 24,
+      "lastMonth": 53
+    },
+    {
+      "name": "@intentsolutionsio/jeremy-google-adk",
+      "lastDay": 1,
       "lastWeek": 14,
       "lastMonth": 53
     },
     {
-      "name": "@intentsolutionsio/mutation-test-runner",
-      "lastDay": 5,
-      "lastWeek": 14,
+      "name": "@intentsolutionsio/load-balancer-configurator",
+      "lastDay": 9,
+      "lastWeek": 23,
       "lastMonth": 53
     },
     {
-      "name": "@intentsolutionsio/code-cleanup",
-      "lastDay": 5,
-      "lastWeek": 14,
+      "name": "@intentsolutionsio/model-versioning-tracker",
+      "lastDay": 11,
+      "lastWeek": 23,
+      "lastMonth": 53
+    },
+    {
+      "name": "@intentsolutionsio/pci-dss-validator",
+      "lastDay": 11,
+      "lastWeek": 22,
+      "lastMonth": 53
+    },
+    {
+      "name": "@intentsolutionsio/ssl-certificate-manager",
+      "lastDay": 11,
+      "lastWeek": 26,
+      "lastMonth": 53
+    },
+    {
+      "name": "@intentsolutionsio/test-doubles-generator",
+      "lastDay": 9,
+      "lastWeek": 24,
+      "lastMonth": 53
+    },
+    {
+      "name": "@intentsolutionsio/blockchain-explorer-cli",
+      "lastDay": 7,
+      "lastWeek": 21,
+      "lastMonth": 52
+    },
+    {
+      "name": "@intentsolutionsio/cors-policy-validator",
+      "lastDay": 9,
+      "lastWeek": 24,
+      "lastMonth": 52
+    },
+    {
+      "name": "@intentsolutionsio/data-preprocessing-pipeline",
+      "lastDay": 7,
+      "lastWeek": 24,
       "lastMonth": 52
     },
     {
       "name": "@intentsolutionsio/database-recovery-manager",
-      "lastDay": 4,
-      "lastWeek": 15,
+      "lastDay": 3,
+      "lastWeek": 18,
       "lastMonth": 52
     },
     {
-      "name": "@intentsolutionsio/gdpr-compliance-scanner",
+      "name": "@intentsolutionsio/helm-chart-generator",
+      "lastDay": 5,
+      "lastWeek": 19,
+      "lastMonth": 52
+    },
+    {
+      "name": "@intentsolutionsio/log-aggregation-setup",
+      "lastDay": 11,
+      "lastWeek": 24,
+      "lastMonth": 52
+    },
+    {
+      "name": "@intentsolutionsio/network-policy-manager",
+      "lastDay": 11,
+      "lastWeek": 24,
+      "lastMonth": 52
+    },
+    {
+      "name": "@intentsolutionsio/nft-rarity-analyzer",
       "lastDay": 10,
-      "lastWeek": 20,
+      "lastWeek": 23,
+      "lastMonth": 52
+    },
+    {
+      "name": "@intentsolutionsio/performance-regression-detector",
+      "lastDay": 11,
+      "lastWeek": 24,
+      "lastMonth": 52
+    },
+    {
+      "name": "@intentsolutionsio/recommendation-engine",
+      "lastDay": 9,
+      "lastWeek": 24,
+      "lastMonth": 52
+    },
+    {
+      "name": "@intentsolutionsio/api-cache-manager",
+      "lastDay": 11,
+      "lastWeek": 27,
       "lastMonth": 51
     },
     {
-      "name": "@intentsolutionsio/ai-commit-gen",
-      "lastDay": 6,
-      "lastWeek": 17,
-      "lastMonth": 50
+      "name": "@intentsolutionsio/browser-compatibility-tester",
+      "lastDay": 11,
+      "lastWeek": 23,
+      "lastMonth": 51
     },
     {
-      "name": "@intentsolutionsio/jeremy-plugin-tool",
-      "lastDay": 8,
-      "lastWeek": 18,
-      "lastMonth": 50
+      "name": "@intentsolutionsio/deployment-pipeline-orchestrator",
+      "lastDay": 7,
+      "lastWeek": 21,
+      "lastMonth": 51
     },
     {
       "name": "@intentsolutionsio/monitoring-stack-deployer",
-      "lastDay": 4,
-      "lastWeek": 18,
+      "lastDay": 3,
+      "lastWeek": 21,
+      "lastMonth": 51
+    },
+    {
+      "name": "@intentsolutionsio/model-deployment-helper",
+      "lastDay": 3,
+      "lastWeek": 15,
+      "lastMonth": 51
+    },
+    {
+      "name": "@intentsolutionsio/network-latency-analyzer",
+      "lastDay": 11,
+      "lastWeek": 25,
+      "lastMonth": 51
+    },
+    {
+      "name": "@intentsolutionsio/sentiment-analysis-tool",
+      "lastDay": 11,
+      "lastWeek": 23,
+      "lastMonth": 51
+    },
+    {
+      "name": "@intentsolutionsio/api-gateway-builder",
+      "lastDay": 11,
+      "lastWeek": 25,
       "lastMonth": 50
     },
     {
-      "name": "@intentsolutionsio/options-flow-analyzer",
-      "lastDay": 4,
-      "lastWeek": 11,
+      "name": "@intentsolutionsio/cache-performance-optimizer",
+      "lastDay": 11,
+      "lastWeek": 25,
       "lastMonth": 50
     },
     {
-      "name": "@intentsolutionsio/security-agent",
+      "name": "@intentsolutionsio/crypto-news-aggregator",
+      "lastDay": 9,
+      "lastWeek": 21,
+      "lastMonth": 50
+    },
+    {
+      "name": "@intentsolutionsio/database-security-scanner",
+      "lastDay": 11,
+      "lastWeek": 24,
+      "lastMonth": 50
+    },
+    {
+      "name": "@intentsolutionsio/gdpr-compliance-scanner",
+      "lastDay": 1,
+      "lastWeek": 21,
+      "lastMonth": 50
+    },
+    {
+      "name": "@intentsolutionsio/gh-dash",
+      "lastDay": 11,
+      "lastWeek": 29,
+      "lastMonth": 50
+    },
+    {
+      "name": "@intentsolutionsio/git-commit-smart",
+      "lastDay": 11,
+      "lastWeek": 23,
+      "lastMonth": 50
+    },
+    {
+      "name": "@intentsolutionsio/grpc-service-generator",
+      "lastDay": 11,
+      "lastWeek": 24,
+      "lastMonth": 50
+    },
+    {
+      "name": "@intentsolutionsio/response-time-tracker",
+      "lastDay": 12,
+      "lastWeek": 25,
+      "lastMonth": 50
+    },
+    {
+      "name": "@intentsolutionsio/research-to-deploy",
       "lastDay": 5,
-      "lastWeek": 16,
+      "lastWeek": 19,
       "lastMonth": 50
     },
     {
-      "name": "@intentsolutionsio/api-error-handler",
-      "lastDay": 13,
+      "name": "@intentsolutionsio/security-misconfiguration-finder",
+      "lastDay": 11,
+      "lastWeek": 25,
+      "lastMonth": 50
+    },
+    {
+      "name": "@intentsolutionsio/002-jeremy-yaml-master-agent",
+      "lastDay": 9,
+      "lastWeek": 22,
+      "lastMonth": 49
+    },
+    {
+      "name": "@intentsolutionsio/api-schema-validator",
+      "lastDay": 11,
+      "lastWeek": 24,
+      "lastMonth": 49
+    },
+    {
+      "name": "@intentsolutionsio/auto-scaling-configurator",
+      "lastDay": 11,
+      "lastWeek": 23,
+      "lastMonth": 49
+    },
+    {
+      "name": "@intentsolutionsio/compliance-report-generator",
+      "lastDay": 9,
+      "lastWeek": 23,
+      "lastMonth": 49
+    },
+    {
+      "name": "@intentsolutionsio/contract-test-validator",
+      "lastDay": 9,
       "lastWeek": 21,
       "lastMonth": 49
     },
     {
-      "name": "@intentsolutionsio/helm-chart-generator",
+      "name": "@intentsolutionsio/database-diff-tool",
+      "lastDay": 7,
+      "lastWeek": 19,
+      "lastMonth": 49
+    },
+    {
+      "name": "@intentsolutionsio/fairdb-operations-kit",
       "lastDay": 4,
-      "lastWeek": 14,
+      "lastWeek": 19,
       "lastMonth": 49
     },
     {
-      "name": "@intentsolutionsio/kubernetes-deployment-creator",
-      "lastDay": 2,
-      "lastWeek": 15,
+      "name": "@intentsolutionsio/security-agent",
+      "lastDay": 1,
+      "lastWeek": 17,
       "lastMonth": 49
     },
     {
-      "name": "@intentsolutionsio/pm-ai-partner",
-      "lastDay": 4,
-      "lastWeek": 14,
+      "name": "@intentsolutionsio/throughput-analyzer",
+      "lastDay": 9,
+      "lastWeek": 23,
       "lastMonth": 49
     },
     {
-      "name": "@intentsolutionsio/service-mesh-configurator",
-      "lastDay": 6,
-      "lastWeek": 14,
+      "name": "@intentsolutionsio/tweetclaw",
+      "lastDay": 9,
+      "lastWeek": 23,
       "lastMonth": 49
     },
     {
-      "name": "@intentsolutionsio/api-test-automation",
-      "lastDay": 5,
-      "lastWeek": 14,
-      "lastMonth": 48
-    },
-    {
-      "name": "@intentsolutionsio/b12-claude-plugin",
-      "lastDay": 6,
-      "lastWeek": 16,
-      "lastMonth": 48
-    },
-    {
-      "name": "@intentsolutionsio/cpu-usage-monitor",
-      "lastDay": 4,
+      "name": "@intentsolutionsio/ansible-playbook-creator",
+      "lastDay": 1,
       "lastWeek": 17,
       "lastMonth": 48
     },
     {
-      "name": "@intentsolutionsio/database-test-manager",
-      "lastDay": 4,
-      "lastWeek": 18,
+      "name": "@intentsolutionsio/api-contract-generator",
+      "lastDay": 11,
+      "lastWeek": 26,
       "lastMonth": 48
     },
     {
-      "name": "@intentsolutionsio/performance-test-suite",
-      "lastDay": 8,
-      "lastWeek": 18,
+      "name": "@intentsolutionsio/api-migration-tool",
+      "lastDay": 11,
+      "lastWeek": 23,
       "lastMonth": 48
     },
     {
-      "name": "@intentsolutionsio/test-data-generator",
-      "lastDay": 5,
-      "lastWeek": 16,
+      "name": "@intentsolutionsio/api-error-handler",
+      "lastDay": 1,
+      "lastWeek": 22,
       "lastMonth": 48
     },
     {
-      "name": "@intentsolutionsio/time-series-forecaster",
-      "lastDay": 8,
+      "name": "@intentsolutionsio/api-rate-limiter",
+      "lastDay": 9,
+      "lastWeek": 25,
+      "lastMonth": 48
+    },
+    {
+      "name": "@intentsolutionsio/application-profiler",
+      "lastDay": 9,
+      "lastWeek": 24,
+      "lastMonth": 48
+    },
+    {
+      "name": "@intentsolutionsio/csrf-protection-validator",
+      "lastDay": 3,
       "lastWeek": 19,
       "lastMonth": 48
     },
     {
-      "name": "@intentsolutionsio/blockchain-explorer-cli",
-      "lastDay": 4,
-      "lastWeek": 14,
-      "lastMonth": 47
+      "name": "@intentsolutionsio/database-audit-logger",
+      "lastDay": 9,
+      "lastWeek": 23,
+      "lastMonth": 48
     },
     {
-      "name": "@intentsolutionsio/bottleneck-detector",
-      "lastDay": 6,
-      "lastWeek": 15,
-      "lastMonth": 47
+      "name": "@intentsolutionsio/database-schema-designer",
+      "lastDay": 9,
+      "lastWeek": 21,
+      "lastMonth": 48
     },
     {
-      "name": "@intentsolutionsio/csrf-protection-validator",
-      "lastDay": 6,
-      "lastWeek": 16,
-      "lastMonth": 47
+      "name": "@intentsolutionsio/database-transaction-monitor",
+      "lastDay": 8,
+      "lastWeek": 23,
+      "lastMonth": 48
     },
     {
-      "name": "@intentsolutionsio/data-preprocessing-pipeline",
-      "lastDay": 5,
-      "lastWeek": 17,
-      "lastMonth": 47
+      "name": "@intentsolutionsio/dependency-checker",
+      "lastDay": 11,
+      "lastWeek": 24,
+      "lastMonth": 48
     },
     {
-      "name": "@intentsolutionsio/database-cache-layer",
-      "lastDay": 4,
-      "lastWeek": 13,
-      "lastMonth": 47
-    },
-    {
-      "name": "@intentsolutionsio/fairdb-operations-kit",
-      "lastDay": 5,
-      "lastWeek": 15,
-      "lastMonth": 47
+      "name": "@intentsolutionsio/distributed-tracing-setup",
+      "lastDay": 7,
+      "lastWeek": 24,
+      "lastMonth": 48
     },
     {
       "name": "@intentsolutionsio/mobile-app-tester",
-      "lastDay": 4,
-      "lastWeek": 13,
-      "lastMonth": 47
-    },
-    {
-      "name": "@intentsolutionsio/model-explainability-tool",
-      "lastDay": 4,
-      "lastWeek": 12,
-      "lastMonth": 47
-    },
-    {
-      "name": "@intentsolutionsio/sugar",
-      "lastDay": 6,
+      "lastDay": 3,
       "lastWeek": 16,
-      "lastMonth": 47
+      "lastMonth": 48
     },
     {
-      "name": "@intentsolutionsio/vulnerability-scanner",
-      "lastDay": 4,
+      "name": "@intentsolutionsio/service-mesh-configurator",
+      "lastDay": 1,
+      "lastWeek": 15,
+      "lastMonth": 48
+    },
+    {
+      "name": "@intentsolutionsio/snapshot-test-manager",
+      "lastDay": 1,
       "lastWeek": 14,
-      "lastMonth": 47
-    },
-    {
-      "name": "@intentsolutionsio/xss-vulnerability-scanner",
-      "lastDay": 4,
-      "lastWeek": 12,
-      "lastMonth": 47
-    },
-    {
-      "name": "@intentsolutionsio/database-archival-system",
-      "lastDay": 4,
-      "lastWeek": 13,
-      "lastMonth": 46
-    },
-    {
-      "name": "@intentsolutionsio/database-replication-manager",
-      "lastDay": 4,
-      "lastWeek": 13,
-      "lastMonth": 46
-    },
-    {
-      "name": "@intentsolutionsio/deployment-pipeline-orchestrator",
-      "lastDay": 4,
-      "lastWeek": 14,
-      "lastMonth": 46
-    },
-    {
-      "name": "@intentsolutionsio/load-balancer-configurator",
-      "lastDay": 4,
-      "lastWeek": 14,
-      "lastMonth": 46
-    },
-    {
-      "name": "@intentsolutionsio/model-evaluation-suite",
-      "lastDay": 6,
-      "lastWeek": 14,
-      "lastMonth": 46
-    },
-    {
-      "name": "@intentsolutionsio/regression-test-tracker",
-      "lastDay": 4,
-      "lastWeek": 13,
-      "lastMonth": 46
+      "lastMonth": 48
     },
     {
       "name": "@intentsolutionsio/sprint",
-      "lastDay": 7,
-      "lastWeek": 16,
-      "lastMonth": 46
-    },
-    {
-      "name": "@intentsolutionsio/test-doubles-generator",
-      "lastDay": 6,
-      "lastWeek": 15,
-      "lastMonth": 46
-    },
-    {
-      "name": "@intentsolutionsio/automl-pipeline-builder",
       "lastDay": 4,
-      "lastWeek": 13,
-      "lastMonth": 45
+      "lastWeek": 20,
+      "lastMonth": 48
     },
     {
-      "name": "@intentsolutionsio/capacity-planning-analyzer",
-      "lastDay": 5,
-      "lastWeek": 16,
-      "lastMonth": 45
+      "name": "@intentsolutionsio/api-load-tester",
+      "lastDay": 11,
+      "lastWeek": 25,
+      "lastMonth": 47
     },
     {
-      "name": "@intentsolutionsio/database-deadlock-detector",
-      "lastDay": 6,
+      "name": "@intentsolutionsio/api-monitoring-dashboard",
+      "lastDay": 11,
+      "lastWeek": 26,
+      "lastMonth": 47
+    },
+    {
+      "name": "@intentsolutionsio/api-test-automation",
+      "lastDay": 1,
       "lastWeek": 15,
-      "lastMonth": 45
+      "lastMonth": 47
+    },
+    {
+      "name": "@intentsolutionsio/boycott-filter",
+      "lastDay": 11,
+      "lastWeek": 23,
+      "lastMonth": 47
+    },
+    {
+      "name": "@intentsolutionsio/database-health-monitor",
+      "lastDay": 11,
+      "lastWeek": 23,
+      "lastMonth": 47
+    },
+    {
+      "name": "@intentsolutionsio/docker-compose-generator",
+      "lastDay": 9,
+      "lastWeek": 23,
+      "lastMonth": 47
+    },
+    {
+      "name": "@intentsolutionsio/neurodivergent-visual-org",
+      "lastDay": 9,
+      "lastWeek": 22,
+      "lastMonth": 47
+    },
+    {
+      "name": "@intentsolutionsio/owasp-compliance-checker",
+      "lastDay": 9,
+      "lastWeek": 22,
+      "lastMonth": 47
+    },
+    {
+      "name": "@intentsolutionsio/agent-context-manager",
+      "lastDay": 9,
+      "lastWeek": 23,
+      "lastMonth": 46
+    },
+    {
+      "name": "@intentsolutionsio/compliance-checker",
+      "lastDay": 5,
+      "lastWeek": 17,
+      "lastMonth": 46
+    },
+    {
+      "name": "@intentsolutionsio/data-visualization-creator",
+      "lastDay": 7,
+      "lastWeek": 18,
+      "lastMonth": 46
+    },
+    {
+      "name": "@intentsolutionsio/database-cache-layer",
+      "lastDay": 1,
+      "lastWeek": 14,
+      "lastMonth": 46
+    },
+    {
+      "name": "@intentsolutionsio/database-sharding-manager",
+      "lastDay": 7,
+      "lastWeek": 19,
+      "lastMonth": 46
     },
     {
       "name": "@intentsolutionsio/deep-learning-optimizer",
+      "lastDay": 3,
+      "lastWeek": 15,
+      "lastMonth": 46
+    },
+    {
+      "name": "@intentsolutionsio/load-test-runner",
+      "lastDay": 9,
+      "lastWeek": 21,
+      "lastMonth": 46
+    },
+    {
+      "name": "@intentsolutionsio/market-movers-scanner",
+      "lastDay": 3,
+      "lastWeek": 17,
+      "lastMonth": 46
+    },
+    {
+      "name": "@intentsolutionsio/ml-model-trainer",
+      "lastDay": 3,
+      "lastWeek": 16,
+      "lastMonth": 46
+    },
+    {
+      "name": "@intentsolutionsio/navigating-github",
+      "lastDay": 11,
+      "lastWeek": 23,
+      "lastMonth": 46
+    },
+    {
+      "name": "@intentsolutionsio/youtube-strategy",
       "lastDay": 4,
-      "lastWeek": 12,
+      "lastWeek": 19,
+      "lastMonth": 46
+    },
+    {
+      "name": "@intentsolutionsio/api-throttling-manager",
+      "lastDay": 7,
+      "lastWeek": 20,
       "lastMonth": 45
     },
     {
-      "name": "@intentsolutionsio/graphql-server-builder",
-      "lastDay": 4,
+      "name": "@intentsolutionsio/performance-budget-validator",
+      "lastDay": 3,
+      "lastWeek": 17,
+      "lastMonth": 45
+    },
+    {
+      "name": "@intentsolutionsio/prettier-markdown-hook",
+      "lastDay": 11,
+      "lastWeek": 23,
+      "lastMonth": 45
+    },
+    {
+      "name": "@intentsolutionsio/real-user-monitoring",
+      "lastDay": 9,
       "lastWeek": 21,
       "lastMonth": 45
     },
     {
-      "name": "@intentsolutionsio/market-movers-scanner",
-      "lastDay": 4,
-      "lastWeek": 14,
-      "lastMonth": 45
-    },
-    {
-      "name": "@intentsolutionsio/ml-model-trainer",
-      "lastDay": 4,
+      "name": "@intentsolutionsio/regression-test-tracker",
+      "lastDay": 1,
       "lastWeek": 13,
       "lastMonth": 45
     },
     {
-      "name": "@intentsolutionsio/recommendation-engine",
-      "lastDay": 6,
-      "lastWeek": 15,
+      "name": "@intentsolutionsio/rest-api-generator",
+      "lastDay": 7,
+      "lastWeek": 26,
       "lastMonth": 45
     },
     {
-      "name": "@intentsolutionsio/sql-query-optimizer",
-      "lastDay": 4,
-      "lastWeek": 12,
+      "name": "@intentsolutionsio/test-environment-manager",
+      "lastDay": 7,
+      "lastWeek": 19,
       "lastMonth": 45
     },
     {
-      "name": "@intentsolutionsio/container-security-scanner",
-      "lastDay": 4,
-      "lastWeek": 13,
-      "lastMonth": 44
+      "name": "@intentsolutionsio/test-coverage-analyzer",
+      "lastDay": 7,
+      "lastWeek": 20,
+      "lastMonth": 45
     },
     {
-      "name": "@intentsolutionsio/database-diff-tool",
-      "lastDay": 4,
-      "lastWeek": 12,
-      "lastMonth": 44
-    },
-    {
-      "name": "@intentsolutionsio/e2e-test-framework",
-      "lastDay": 5,
-      "lastWeek": 15,
-      "lastMonth": 44
-    },
-    {
-      "name": "@intentsolutionsio/environment-config-manager",
-      "lastDay": 4,
-      "lastWeek": 14,
-      "lastMonth": 44
-    },
-    {
-      "name": "@intentsolutionsio/gitops-workflow-builder",
-      "lastDay": 4,
-      "lastWeek": 13,
-      "lastMonth": 44
-    },
-    {
-      "name": "@intentsolutionsio/pci-dss-validator",
-      "lastDay": 4,
-      "lastWeek": 11,
-      "lastMonth": 44
-    },
-    {
-      "name": "@intentsolutionsio/performance-budget-validator",
-      "lastDay": 6,
-      "lastWeek": 14,
-      "lastMonth": 44
-    },
-    {
-      "name": "@intentsolutionsio/accessibility-test-scanner",
-      "lastDay": 5,
-      "lastWeek": 13,
-      "lastMonth": 43
-    },
-    {
-      "name": "@intentsolutionsio/compliance-checker",
-      "lastDay": 4,
-      "lastWeek": 12,
-      "lastMonth": 43
-    },
-    {
-      "name": "@intentsolutionsio/crypto-news-aggregator",
-      "lastDay": 4,
-      "lastWeek": 12,
-      "lastMonth": 43
-    },
-    {
-      "name": "@intentsolutionsio/database-migration-manager",
-      "lastDay": 4,
-      "lastWeek": 14,
-      "lastMonth": 43
-    },
-    {
-      "name": "@intentsolutionsio/distributed-tracing-setup",
+      "name": "@intentsolutionsio/webhook-handler-creator",
       "lastDay": 9,
-      "lastWeek": 17,
-      "lastMonth": 43
+      "lastWeek": 22,
+      "lastMonth": 45
+    },
+    {
+      "name": "@intentsolutionsio/api-documentation-generator",
+      "lastDay": 9,
+      "lastWeek": 22,
+      "lastMonth": 44
+    },
+    {
+      "name": "@intentsolutionsio/api-security-scanner",
+      "lastDay": 9,
+      "lastWeek": 21,
+      "lastMonth": 44
     },
     {
       "name": "@intentsolutionsio/error-rate-monitor",
-      "lastDay": 4,
-      "lastWeek": 13,
-      "lastMonth": 43
-    },
-    {
-      "name": "@intentsolutionsio/feature-engineering-toolkit",
-      "lastDay": 7,
+      "lastDay": 3,
       "lastWeek": 16,
-      "lastMonth": 43
+      "lastMonth": 44
     },
     {
-      "name": "@intentsolutionsio/gas-fee-optimizer",
-      "lastDay": 4,
-      "lastWeek": 13,
-      "lastMonth": 43
+      "name": "@intentsolutionsio/encryption-tool",
+      "lastDay": 5,
+      "lastWeek": 19,
+      "lastMonth": 44
     },
     {
-      "name": "@intentsolutionsio/log-aggregation-setup",
-      "lastDay": 4,
-      "lastWeek": 13,
-      "lastMonth": 43
+      "name": "@intentsolutionsio/graphql-server-builder",
+      "lastDay": 1,
+      "lastWeek": 22,
+      "lastMonth": 44
     },
     {
-      "name": "@intentsolutionsio/network-policy-manager",
-      "lastDay": 4,
-      "lastWeek": 13,
-      "lastMonth": 43
-    },
-    {
-      "name": "@intentsolutionsio/pi-pathfinder",
-      "lastDay": 4,
-      "lastWeek": 13,
-      "lastMonth": 43
-    },
-    {
-      "name": "@intentsolutionsio/stored-procedure-generator",
-      "lastDay": 4,
-      "lastWeek": 13,
-      "lastMonth": 43
-    },
-    {
-      "name": "@intentsolutionsio/staking-rewards-optimizer",
-      "lastDay": 4,
-      "lastWeek": 15,
-      "lastMonth": 43
-    },
-    {
-      "name": "@intentsolutionsio/002-jeremy-yaml-master-agent",
-      "lastDay": 4,
-      "lastWeek": 13,
-      "lastMonth": 42
-    },
-    {
-      "name": "@intentsolutionsio/api-cache-manager",
-      "lastDay": 4,
-      "lastWeek": 16,
-      "lastMonth": 42
-    },
-    {
-      "name": "@intentsolutionsio/browser-compatibility-tester",
-      "lastDay": 4,
-      "lastWeek": 12,
-      "lastMonth": 42
-    },
-    {
-      "name": "@intentsolutionsio/computer-vision-processor",
-      "lastDay": 4,
-      "lastWeek": 12,
-      "lastMonth": 42
-    },
-    {
-      "name": "@intentsolutionsio/compliance-report-generator",
-      "lastDay": 4,
-      "lastWeek": 14,
-      "lastMonth": 42
-    },
-    {
-      "name": "@intentsolutionsio/contract-test-validator",
-      "lastDay": 4,
-      "lastWeek": 12,
-      "lastMonth": 42
-    },
-    {
-      "name": "@intentsolutionsio/database-schema-designer",
-      "lastDay": 4,
-      "lastWeek": 12,
-      "lastMonth": 42
-    },
-    {
-      "name": "@intentsolutionsio/database-transaction-monitor",
-      "lastDay": 6,
-      "lastWeek": 15,
-      "lastMonth": 42
-    },
-    {
-      "name": "@intentsolutionsio/hipaa-compliance-checker",
-      "lastDay": 4,
-      "lastWeek": 12,
-      "lastMonth": 42
-    },
-    {
-      "name": "@intentsolutionsio/infrastructure-metrics-collector",
-      "lastDay": 6,
-      "lastWeek": 15,
-      "lastMonth": 42
-    },
-    {
-      "name": "@intentsolutionsio/performance-optimization-advisor",
-      "lastDay": 4,
-      "lastWeek": 13,
-      "lastMonth": 42
-    },
-    {
-      "name": "@intentsolutionsio/sentiment-analysis-tool",
-      "lastDay": 4,
-      "lastWeek": 12,
-      "lastMonth": 42
-    },
-    {
-      "name": "@intentsolutionsio/synthetic-monitoring-setup",
-      "lastDay": 4,
-      "lastWeek": 13,
-      "lastMonth": 42
-    },
-    {
-      "name": "@intentsolutionsio/test-report-generator",
-      "lastDay": 6,
-      "lastWeek": 15,
-      "lastMonth": 42
-    },
-    {
-      "name": "@intentsolutionsio/throughput-analyzer",
-      "lastDay": 6,
-      "lastWeek": 14,
-      "lastMonth": 42
-    },
-    {
-      "name": "@intentsolutionsio/tweetclaw",
-      "lastDay": 4,
-      "lastWeek": 14,
-      "lastMonth": 42
-    },
-    {
-      "name": "@intentsolutionsio/application-profiler",
-      "lastDay": 6,
-      "lastWeek": 15,
-      "lastMonth": 41
-    },
-    {
-      "name": "@intentsolutionsio/authentication-validator",
-      "lastDay": 4,
-      "lastWeek": 12,
-      "lastMonth": 41
-    },
-    {
-      "name": "@intentsolutionsio/cache-performance-optimizer",
-      "lastDay": 6,
-      "lastWeek": 14,
-      "lastMonth": 41
-    },
-    {
-      "name": "@intentsolutionsio/clustering-algorithm-runner",
-      "lastDay": 4,
-      "lastWeek": 12,
-      "lastMonth": 41
-    },
-    {
-      "name": "@intentsolutionsio/data-visualization-creator",
-      "lastDay": 4,
-      "lastWeek": 11,
-      "lastMonth": 41
-    },
-    {
-      "name": "@intentsolutionsio/discovery-questionnaire",
-      "lastDay": 6,
-      "lastWeek": 14,
-      "lastMonth": 41
-    },
-    {
-      "name": "@intentsolutionsio/git-commit-smart",
-      "lastDay": 4,
-      "lastWeek": 16,
-      "lastMonth": 41
-    },
-    {
-      "name": "@intentsolutionsio/grpc-service-generator",
-      "lastDay": 4,
-      "lastWeek": 13,
-      "lastMonth": 41
+      "name": "@intentsolutionsio/hello-world",
+      "lastDay": 11,
+      "lastWeek": 23,
+      "lastMonth": 44
     },
     {
       "name": "@intentsolutionsio/input-validation-scanner",
-      "lastDay": 4,
-      "lastWeek": 13,
+      "lastDay": 5,
+      "lastWeek": 18,
+      "lastMonth": 44
+    },
+    {
+      "name": "@intentsolutionsio/metrics-aggregator",
+      "lastDay": 7,
+      "lastWeek": 19,
+      "lastMonth": 44
+    },
+    {
+      "name": "@intentsolutionsio/soc2-audit-helper",
+      "lastDay": 7,
+      "lastWeek": 19,
+      "lastMonth": 44
+    },
+    {
+      "name": "@intentsolutionsio/sow-generator",
+      "lastDay": 11,
+      "lastWeek": 24,
+      "lastMonth": 44
+    },
+    {
+      "name": "@intentsolutionsio/computer-vision-processor",
+      "lastDay": 3,
+      "lastWeek": 15,
+      "lastMonth": 43
+    },
+    {
+      "name": "@intentsolutionsio/crypto-signal-generator",
+      "lastDay": 7,
+      "lastWeek": 21,
+      "lastMonth": 43
+    },
+    {
+      "name": "@intentsolutionsio/data-seeder-generator",
+      "lastDay": 3,
+      "lastWeek": 16,
+      "lastMonth": 43
+    },
+    {
+      "name": "@intentsolutionsio/e2e-test-framework",
+      "lastDay": 1,
+      "lastWeek": 16,
+      "lastMonth": 43
+    },
+    {
+      "name": "@intentsolutionsio/formatter",
+      "lastDay": 9,
+      "lastWeek": 21,
+      "lastMonth": 43
+    },
+    {
+      "name": "@intentsolutionsio/performance-optimization-advisor",
+      "lastDay": 3,
+      "lastWeek": 16,
+      "lastMonth": 43
+    },
+    {
+      "name": "@intentsolutionsio/perplexity-pack",
+      "lastDay": 1,
+      "lastWeek": 15,
+      "lastMonth": 43
+    },
+    {
+      "name": "@intentsolutionsio/accessibility-test-scanner",
+      "lastDay": 1,
+      "lastWeek": 14,
+      "lastMonth": 42
+    },
+    {
+      "name": "@intentsolutionsio/api-mock-server",
+      "lastDay": 11,
+      "lastWeek": 23,
+      "lastMonth": 42
+    },
+    {
+      "name": "@intentsolutionsio/authentication-validator",
+      "lastDay": 3,
+      "lastWeek": 15,
+      "lastMonth": 42
+    },
+    {
+      "name": "@intentsolutionsio/cloud-cost-optimizer",
+      "lastDay": 5,
+      "lastWeek": 17,
+      "lastMonth": 42
+    },
+    {
+      "name": "@intentsolutionsio/database-connection-pooler",
+      "lastDay": 1,
+      "lastWeek": 14,
+      "lastMonth": 42
+    },
+    {
+      "name": "@intentsolutionsio/discovery-questionnaire",
+      "lastDay": 3,
+      "lastWeek": 17,
+      "lastMonth": 42
+    },
+    {
+      "name": "@intentsolutionsio/hyperfocus",
+      "lastDay": 6,
+      "lastWeek": 15,
+      "lastMonth": 42
+    },
+    {
+      "name": "@intentsolutionsio/search-to-slack",
+      "lastDay": 9,
+      "lastWeek": 23,
+      "lastMonth": 42
+    },
+    {
+      "name": "@intentsolutionsio/shipwright",
+      "lastDay": 11,
+      "lastWeek": 23,
+      "lastMonth": 42
+    },
+    {
+      "name": "@intentsolutionsio/stored-procedure-generator",
+      "lastDay": 1,
+      "lastWeek": 14,
+      "lastMonth": 42
+    },
+    {
+      "name": "@intentsolutionsio/visual-regression-tester",
+      "lastDay": 3,
+      "lastWeek": 17,
+      "lastMonth": 42
+    },
+    {
+      "name": "@intentsolutionsio/api-versioning-manager",
+      "lastDay": 7,
+      "lastWeek": 19,
       "lastMonth": 41
     },
     {
       "name": "@intentsolutionsio/security-headers-analyzer",
-      "lastDay": 4,
-      "lastWeek": 13,
-      "lastMonth": 41
-    },
-    {
-      "name": "@intentsolutionsio/visual-regression-tester",
-      "lastDay": 6,
-      "lastWeek": 14,
-      "lastMonth": 41
-    },
-    {
-      "name": "@intentsolutionsio/api-schema-validator",
-      "lastDay": 4,
-      "lastWeek": 13,
-      "lastMonth": 40
-    },
-    {
-      "name": "@intentsolutionsio/api-throttling-manager",
-      "lastDay": 4,
-      "lastWeek": 13,
-      "lastMonth": 40
-    },
-    {
-      "name": "@intentsolutionsio/docker-compose-generator",
-      "lastDay": 4,
-      "lastWeek": 14,
-      "lastMonth": 40
-    },
-    {
-      "name": "@intentsolutionsio/hyperfocus",
       "lastDay": 2,
-      "lastWeek": 9,
-      "lastMonth": 40
+      "lastWeek": 15,
+      "lastMonth": 41
     },
     {
-      "name": "@intentsolutionsio/log-analysis-tool",
-      "lastDay": 4,
-      "lastWeek": 12,
-      "lastMonth": 40
-    },
-    {
-      "name": "@intentsolutionsio/neurodivergent-visual-org",
-      "lastDay": 4,
+      "name": "@intentsolutionsio/synthetic-monitoring-setup",
+      "lastDay": 1,
       "lastWeek": 14,
-      "lastMonth": 40
+      "lastMonth": 41
     },
     {
-      "name": "@intentsolutionsio/owasp-compliance-checker",
-      "lastDay": 4,
-      "lastWeek": 13,
-      "lastMonth": 40
-    },
-    {
-      "name": "@intentsolutionsio/rest-api-generator",
-      "lastDay": 10,
-      "lastWeek": 19,
-      "lastMonth": 40
-    },
-    {
-      "name": "@intentsolutionsio/session-security-checker",
-      "lastDay": 4,
-      "lastWeek": 12,
-      "lastMonth": 40
-    },
-    {
-      "name": "@intentsolutionsio/test-environment-manager",
-      "lastDay": 4,
-      "lastWeek": 12,
-      "lastMonth": 40
+      "name": "@intentsolutionsio/staking-rewards-optimizer",
+      "lastDay": 3,
+      "lastWeek": 18,
+      "lastMonth": 41
     },
     {
       "name": "@intentsolutionsio/zapier-zap-builder",
-      "lastDay": 4,
-      "lastWeek": 13,
+      "lastDay": 3,
+      "lastWeek": 16,
+      "lastMonth": 41
+    },
+    {
+      "name": "@intentsolutionsio/appfolio-pack",
+      "lastDay": 3,
+      "lastWeek": 14,
       "lastMonth": 40
     },
     {
-      "name": "@intentsolutionsio/access-control-auditor",
-      "lastDay": 6,
-      "lastWeek": 14,
-      "lastMonth": 39
-    },
-    {
-      "name": "@intentsolutionsio/agent-context-manager",
-      "lastDay": 4,
-      "lastWeek": 14,
-      "lastMonth": 39
-    },
-    {
-      "name": "@intentsolutionsio/api-contract-generator",
-      "lastDay": 6,
-      "lastWeek": 15,
-      "lastMonth": 39
-    },
-    {
-      "name": "@intentsolutionsio/api-migration-tool",
-      "lastDay": 4,
-      "lastWeek": 12,
-      "lastMonth": 39
-    },
-    {
-      "name": "@intentsolutionsio/apm-dashboard-creator",
-      "lastDay": 4,
-      "lastWeek": 13,
-      "lastMonth": 39
-    },
-    {
       "name": "@intentsolutionsio/database-documentation-gen",
-      "lastDay": 4,
-      "lastWeek": 12,
-      "lastMonth": 39
-    },
-    {
-      "name": "@intentsolutionsio/database-partition-manager",
-      "lastDay": 4,
-      "lastWeek": 12,
-      "lastMonth": 39
-    },
-    {
-      "name": "@intentsolutionsio/dependency-checker",
-      "lastDay": 4,
-      "lastWeek": 13,
-      "lastMonth": 39
-    },
-    {
-      "name": "@intentsolutionsio/load-test-runner",
-      "lastDay": 4,
-      "lastWeek": 12,
-      "lastMonth": 39
-    },
-    {
-      "name": "@intentsolutionsio/load-balancer-tester",
-      "lastDay": 4,
-      "lastWeek": 12,
-      "lastMonth": 39
-    },
-    {
-      "name": "@intentsolutionsio/metrics-aggregator",
-      "lastDay": 4,
-      "lastWeek": 12,
-      "lastMonth": 39
+      "lastDay": 3,
+      "lastWeek": 15,
+      "lastMonth": 40
     },
     {
       "name": "@intentsolutionsio/resource-usage-tracker",
-      "lastDay": 4,
-      "lastWeek": 13,
-      "lastMonth": 39
+      "lastDay": 3,
+      "lastWeek": 16,
+      "lastMonth": 40
     },
     {
-      "name": "@intentsolutionsio/security-audit-reporter",
-      "lastDay": 4,
-      "lastWeek": 12,
-      "lastMonth": 39
-    },
-    {
-      "name": "@intentsolutionsio/soc2-audit-helper",
-      "lastDay": 4,
-      "lastWeek": 12,
-      "lastMonth": 39
-    },
-    {
-      "name": "@intentsolutionsio/unit-test-generator",
-      "lastDay": 4,
-      "lastWeek": 13,
-      "lastMonth": 39
-    },
-    {
-      "name": "@intentsolutionsio/webhook-handler-creator",
-      "lastDay": 4,
-      "lastWeek": 13,
-      "lastMonth": 39
-    },
-    {
-      "name": "@intentsolutionsio/api-load-tester",
-      "lastDay": 6,
-      "lastWeek": 14,
-      "lastMonth": 38
-    },
-    {
-      "name": "@intentsolutionsio/api-monitoring-dashboard",
-      "lastDay": 6,
+      "name": "@intentsolutionsio/dataset-splitter",
+      "lastDay": 3,
       "lastWeek": 15,
-      "lastMonth": 38
+      "lastMonth": 39
     },
     {
-      "name": "@intentsolutionsio/api-request-logger",
-      "lastDay": 4,
-      "lastWeek": 12,
-      "lastMonth": 38
+      "name": "@intentsolutionsio/regression-analysis-tool",
+      "lastDay": 3,
+      "lastWeek": 15,
+      "lastMonth": 39
     },
     {
-      "name": "@intentsolutionsio/boycott-filter",
-      "lastDay": 4,
-      "lastWeek": 12,
-      "lastMonth": 38
+      "name": "@intentsolutionsio/session-security-checker",
+      "lastDay": 1,
+      "lastWeek": 13,
+      "lastMonth": 39
     },
     {
-      "name": "@intentsolutionsio/calendar-to-workflow",
-      "lastDay": 4,
-      "lastWeek": 12,
-      "lastMonth": 38
-    },
-    {
-      "name": "@intentsolutionsio/crypto-signal-generator",
-      "lastDay": 4,
-      "lastWeek": 14,
-      "lastMonth": 38
-    },
-    {
-      "name": "@intentsolutionsio/database-health-monitor",
-      "lastDay": 4,
-      "lastWeek": 12,
+      "name": "@intentsolutionsio/access-control-auditor",
+      "lastDay": 1,
+      "lastWeek": 15,
       "lastMonth": 38
     },
     {
       "name": "@intentsolutionsio/database-query-profiler",
-      "lastDay": 6,
-      "lastWeek": 14,
-      "lastMonth": 38
-    },
-    {
-      "name": "@intentsolutionsio/file-to-code",
-      "lastDay": 4,
-      "lastWeek": 11,
-      "lastMonth": 38
-    },
-    {
-      "name": "@intentsolutionsio/framer-pack",
-      "lastDay": 3,
-      "lastWeek": 11,
-      "lastMonth": 38
+      "lastDay": 1,
+      "lastWeek": 15,
+      "lastMonth": 37
     },
     {
       "name": "@intentsolutionsio/integration-test-runner",
-      "lastDay": 4,
-      "lastWeek": 12,
-      "lastMonth": 38
+      "lastDay": 1,
+      "lastWeek": 13,
+      "lastMonth": 37
     },
     {
-      "name": "@intentsolutionsio/real-user-monitoring",
-      "lastDay": 4,
-      "lastWeek": 12,
-      "lastMonth": 38
-    },
-    {
-      "name": "@intentsolutionsio/regression-analysis-tool",
-      "lastDay": 4,
-      "lastWeek": 12,
-      "lastMonth": 38
+      "name": "@intentsolutionsio/promptbook",
+      "lastDay": 1,
+      "lastWeek": 16,
+      "lastMonth": 37
     },
     {
       "name": "@intentsolutionsio/sla-sli-tracker",
-      "lastDay": 4,
-      "lastWeek": 12,
-      "lastMonth": 38
-    },
-    {
-      "name": "@intentsolutionsio/api-response-validator",
-      "lastDay": 4,
-      "lastWeek": 12,
+      "lastDay": 1,
+      "lastWeek": 13,
       "lastMonth": 37
     },
     {
-      "name": "@intentsolutionsio/api-security-scanner",
-      "lastDay": 4,
-      "lastWeek": 12,
-      "lastMonth": 37
-    },
-    {
-      "name": "@intentsolutionsio/navigating-github",
-      "lastDay": 4,
-      "lastWeek": 12,
-      "lastMonth": 37
-    },
-    {
-      "name": "@intentsolutionsio/api-event-emitter",
-      "lastDay": 4,
-      "lastWeek": 12,
-      "lastMonth": 36
-    },
-    {
-      "name": "@intentsolutionsio/api-versioning-manager",
-      "lastDay": 4,
-      "lastWeek": 12,
-      "lastMonth": 36
-    },
-    {
-      "name": "@intentsolutionsio/prettier-markdown-hook",
-      "lastDay": 4,
-      "lastWeek": 12,
-      "lastMonth": 36
-    },
-    {
-      "name": "@intentsolutionsio/websocket-server-builder",
-      "lastDay": 4,
+      "name": "@intentsolutionsio/security-incident-responder",
+      "lastDay": 1,
       "lastWeek": 13,
       "lastMonth": 36
     },
     {
-      "name": "@intentsolutionsio/market-sentiment-analyzer",
+      "name": "claude-plugin-validator",
       "lastDay": 4,
       "lastWeek": 12,
+      "lastMonth": 36
+    },
+    {
+      "name": "@intentsolutionsio/api-event-emitter",
+      "lastDay": 1,
+      "lastWeek": 13,
       "lastMonth": 35
     },
     {
-      "name": "@intentsolutionsio/roi-calculator",
-      "lastDay": 4,
-      "lastWeek": 12,
-      "lastMonth": 35
-    },
-    {
-      "name": "@intentsolutionsio/search-to-slack",
-      "lastDay": 6,
+      "name": "@intentsolutionsio/apple-notes-pack",
+      "lastDay": 3,
       "lastWeek": 14,
       "lastMonth": 35
     },
     {
-      "name": "@intentsolutionsio/sow-generator",
-      "lastDay": 4,
-      "lastWeek": 13,
+      "name": "@intentsolutionsio/websocket-server-builder",
+      "lastDay": 1,
+      "lastWeek": 14,
       "lastMonth": 35
     },
     {
-      "name": "claude-plugin-validator",
+      "name": "@intentsolutionsio/on-chain-analytics",
       "lastDay": 1,
-      "lastWeek": 9,
+      "lastWeek": 13,
       "lastMonth": 34
-    },
-    {
-      "name": "@intentsolutionsio/api-mock-server",
-      "lastDay": 4,
-      "lastWeek": 12,
-      "lastMonth": 33
     }
   ]
 }
